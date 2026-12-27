@@ -44,7 +44,7 @@ button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .btn{min-height:52px;padding:12px 30px;border:0;border-radius:26px;background:var(--red);color:#fff;transition:transform .2s}
 .btn:active{transform:scale(.96)}
 .ghost{background:#2a0f1ad9}
-.sent{margin-top:18px;font-size:15px}
+.sent{margin-top:20px;font-size:20px}
 #open .btn{margin-top:36px}
 
 #music{position:fixed;z-index:5;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));width:48px;height:48px;padding:12px;border:0;border-radius:50%;background:#04121680}
@@ -232,7 +232,7 @@ function tell(answer) {
   fetch('https://api.web3forms.com/submit', {method: 'POST', keepalive: true,
     headers: {'Content-Type': 'application/json', Accept: 'application/json'},
     body: JSON.stringify({access_key: KEY, subject: 'Хариу ирлээ: ' + answer, message: answer})})
-    .then(a => { if (a.ok) document.querySelectorAll('.sent').forEach(p => p.textContent = 'Хариуг чинь надад хүргэлээ.'); })
+    .then(a => { if (a.ok) document.querySelectorAll('.sent').forEach(p => p.textContent = 'Баярлалаа ❤️'); })
     .catch(() => {});
 }
 document.querySelector('#ask [data-go=yes]').addEventListener('click', () => tell('Тийм'));
